@@ -11,7 +11,7 @@ URL Shortener is a frontend web application built with React that allows users t
 
 ## Tech Stack
 - Frontend: React, JavaScript
-- Styling: CSS / Tailwind CSS
+- Styling: Tailwind CSS
 - Communication: REST API
 - Backend (separate service): Go
 - Tools: Git, GitHub
